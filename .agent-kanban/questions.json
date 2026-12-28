@@ -1,0 +1,38 @@
+[
+  {
+    "id": "q3",
+    "question": "Should each book row be text only (title and author, like the musings list) or include a small cover thumbnail?",
+    "choices": [
+      "Text only",
+      "Small cover thumbnails"
+    ],
+    "default": "Text only",
+    "blocking": false
+  },
+  {
+    "id": "q4",
+    "question": "Where should the allowlist of books live? A list of titles in the repo is the safe option: a book shows only after its title is committed. A Goodreads shelf you tag books with needs no commits, but I tested it and it is unsafe: if that shelf is ever renamed or deleted, Goodreads silently returns your whole currently-reading shelf instead.",
+    "choices": [
+      "List of titles in the repo",
+      "Goodreads shelf"
+    ],
+    "default": "List of titles in the repo",
+    "blocking": false
+  },
+  {
+    "id": "q5",
+    "question": "Which titles should the allowlist start with? The three in the mocks are the books on your currently-reading shelf today: The Well of Ascension, Poor Charlie's Almanack, The Art of Doing Science and Engineering. Reply with a different list if any of those should stay private.",
+    "default": "Those three titles",
+    "blocking": false
+  },
+  {
+    "id": "q6",
+    "question": "This repo is public. The design now keeps your Goodreads id out of the repo (it goes in a Vercel environment variable), but an earlier commit on this PR's branch and the PR description's edit history still contain the profile link you sent. Should I rewrite the branch (force-push) so the link is gone from its commits? The PR description's edit history can only be cleared by you on GitHub.",
+    "choices": [
+      "Leave it",
+      "Rewrite the branch"
+    ],
+    "default": "Leave it",
+    "blocking": false
+  }
+]
