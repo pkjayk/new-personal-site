@@ -1,0 +1,9 @@
+[
+  {
+    "id": "s1",
+    "step": "Add an environment variable GOODREADS_USER_ID to the Vercel project (Production and Preview). The value is the number in your Goodreads profile URL.",
+    "why": "The repo is public, so the id is read from the environment instead of being committed. Until it is set, the \"What I'm reading\" section stays hidden. It is only needed once the implementation ships, so it does not hold up this design.",
+    "where": "https://vercel.com/dashboard",
+    "when": "after"
+  }
+]
