@@ -1,4 +1,5 @@
 import { BlogPosts } from 'app/components/posts'
+import { Reading } from 'app/components/reading'
 import Link from 'next/link'
 import Image from 'next/image'
 import profilePic from '../public/profile.jpeg'
@@ -32,6 +33,7 @@ export default function Page() {
       </div>
       <div className="my-8">
         <BlogPosts />
+        <Reading />
       </div>
     </section>
   )
