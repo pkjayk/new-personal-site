@@ -1,0 +1,22 @@
+[
+  {
+    "id": "q1",
+    "question": "What is your Goodreads profile URL (or user id)? The site reads your public \"currently-reading\" shelf, so the profile must be viewable without signing in. Without an answer the implementation card will ask again before it can show real books.",
+    "default": "Not known yet; the implementation card asks before shipping",
+    "blocking": false
+  },
+  {
+    "id": "q2",
+    "question": "The musings list appears on both the home page and /musings. Where should \"What I'm reading\" go?",
+    "choices": ["Both the home page and /musings", "/musings only"],
+    "default": "Both the home page and /musings",
+    "blocking": false
+  },
+  {
+    "id": "q3",
+    "question": "Should each book row be text only (title and author, like the musings list) or include a small cover thumbnail?",
+    "choices": ["Text only", "Small cover thumbnails"],
+    "default": "Text only",
+    "blocking": false
+  }
+]
